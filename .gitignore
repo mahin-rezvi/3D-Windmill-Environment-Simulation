@@ -1,0 +1,9 @@
+build/
+windmill_sim
+.codex
+
+*.o
+*.obj
+*.exe
+
+.DS_Store
