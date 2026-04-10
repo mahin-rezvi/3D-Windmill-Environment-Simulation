@@ -1,6 +1,5 @@
 build/
 windmill_sim
-.codex
 
 *.o
 *.obj
