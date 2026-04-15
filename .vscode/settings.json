@@ -1,0 +1,7 @@
+{
+  "code-runner.runInTerminal": true,
+  "code-runner.saveFileBeforeRun": true,
+  "code-runner.executorMap": {
+    "cpp": "cd $dir && g++ main.cpp scene.cpp objects.cpp weather.cpp lighting.cpp camera.cpp input.cpp utils.cpp -o windmill_sim.exe -lfreeglut -lopengl32 -lglu32 -lwinmm -lgdi32 && .\\windmill_sim.exe"
+  }
+}

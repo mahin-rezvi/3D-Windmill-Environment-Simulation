@@ -1,0 +1,35 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "Build windmill (MinGW)",
+      "type": "shell",
+      "command": "g++",
+      "args": [
+        "main.cpp",
+        "scene.cpp",
+        "objects.cpp",
+        "weather.cpp",
+        "lighting.cpp",
+        "camera.cpp",
+        "input.cpp",
+        "utils.cpp",
+        "-o",
+        "windmill_sim.exe",
+        "-lfreeglut",
+        "-lopengl32",
+        "-lglu32",
+        "-lwinmm",
+        "-lgdi32"
+      ],
+      "options": {
+        "cwd": "${workspaceFolder}"
+      },
+      "group": {
+        "kind": "build",
+        "isDefault": true
+      },
+      "problemMatcher": ["$gcc"]
+    }
+  ]
+}
